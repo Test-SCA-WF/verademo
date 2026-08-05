@@ -77,6 +77,13 @@
 			<artifactId>slf4j-log4j12</artifactId>
 			<version>1.7.7</version>
 		</dependency>
+		<!-- Pin transitive dependency ch.qos.logback:logback-core for security update -->
+		<dependency>
+			<groupId>ch.qos.logback</groupId>
+			<artifactId>logback-core</artifactId>
+			<version>1.5.25</version>
+		</dependency>
+
 
 		<!-- Apache Commons dependencies -->
 		<dependency>
